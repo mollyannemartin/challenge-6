@@ -1,0 +1,199 @@
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+
+/* General styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #f4f1ec;
+    color: #171717;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #6B6B6B;
+    color: #f4f1ec;
+}
+
+.logo h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #D4A72C;
+}
+
+.logo p {
+    font-size: 0.65rem;
+    letter-spacing: 4px;
+    font-weight: 300;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #f4f1ec;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Hero section */
+.hero {
+    background-color: #242424;
+    color: #f4f1ec;
+    padding: 70px 8%;
+}
+
+/* Intro text */
+.intro {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 5px;
+    color: #D4A72C;
+    margin-bottom: 25px;
+}
+
+/* Main heading */
+.hero h1 {
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(3rem, 9vw, 8rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 8px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #D4A72C;
+}
+
+/* Subtitle */
+.hero-subtitle {
+    font-size: 1.1rem;
+    font-weight: 300;
+    font-style: italic;
+    letter-spacing: 1px;
+    margin-top: 20px;
+}
+
+/* Secondary heading */
+.secondary-heading {
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: 500;
+    letter-spacing: 4px;
+    line-height: 1.4;
+    color: #999999;
+    margin-top: 70px;
+}
+
+/* Supporting content */
+.text-content {
+    display: flex;
+    gap: 40px;
+    align-items: stretch;
+    margin-top: 45px;
+}
+
+.main-copy {
+    flex: 3;
+}
+
+.main-copy h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.main-copy p {
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.9;
+    letter-spacing: 0.3px;
+    margin-bottom: 15px;
+    color: #d6d6d6;
+}
+
+aside {
+    flex: 1;
+    border-left: 5px solid #D4A72C;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+}
+
+aside p {
+    font-family: "Oswald", sans-serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    color: #D4A72C;
+}
+
+/* Footer */
+footer {
+    background-color: #6B6B6B;
+    color: #f4f1ec;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+    }
+
+    .hero h1 {
+        letter-spacing: 3px;
+    }
+
+    .secondary-heading {
+        margin-top: 45px;
+    }
+
+    .text-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    aside {
+        border-left: 5px solid #D4A72C;
+    }
+}
